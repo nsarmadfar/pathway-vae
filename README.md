@@ -17,6 +17,10 @@ directly as "how active is each programme in this cell", without any post hoc ex
   labels, keeps most of the cell-type information of an unconstrained VAE (balanced accuracy 0.87 vs 0.90), and its
   latent dimensions are **far more reproducible across random seeds** (r = 0.92 vs 0.29).
 
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong.
+
 ---
 
 ## Why
